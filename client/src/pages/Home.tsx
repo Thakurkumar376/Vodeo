@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useVideos, useCreateVideo } from "@/hooks/use-videos";
 import { VideoCard } from "@/components/VideoCard";
-import { Sparkles, History, Zap, Settings2, Plus, ArrowRight } from "lucide-react";
+import { Sparkles, History, Zap, Settings2, Plus, ArrowRight, Clock } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useToast } from "@/hooks/use-toast";
 import { z } from "zod";
